@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Assignment 1 (Koh Kian Wai 34154965)</string>
+    <string name="title_activity_login_screen">LoginScreen</string>
+    <string name="title_activity_questionnaire">QuestionnaireActivity</string>
+    <string name="title_activity_home_screen">HomeScreenActivity</string>
+    <string name="title_activity_insights_screen">InsightsScreenActivity</string>
+    <string name="title_activity_register_screen">RegisterScreenActivity</string>
+    <string name="title_activity_settings_screen">SettingsScreenActivity</string>
+    <string name="title_activity_nutri_coach_screen">NutriCoachScreenActivity</string>
+</resources>
